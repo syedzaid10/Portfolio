@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-pap1D9+yN1r4u7cbTxCEjNnQb5f3bTqB5vP6p4Bj1P1kR+0fZ1YyKpQqVqraSbzq5Q0B6F5eTsa5J9XG2DR6VA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Particles.js CDN -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<!-- particles.js Library -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="particles-js"></div>
+
+  <header>
+    <div class="logo">Portfolio</div>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="intro card">
+        <h1>Hi, I'm <span id="typed-name"></span></h1>
+        <p class="lead">Frontend Developer | Tech Enthusiast | Creator</p>
+        <div class="cta">
+          <button class="btn" onclick="location.href='#projects'">See my work</button>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:14px;align-items:center" class="flex">
+        </div>
+      </div>
+
+      <aside class="card profile">
+  <div class="avatar">
+    <img src="my pic.jpg" alt="Profile Photo">
+  </div>
+  <div class="muted">Frontend Developer</div>
+</aside>
+</section>
+
+    <section id="about">
+      <div class="card">
+        <h2>About</h2>
+        <p class="muted">Hi, I’m Syed Zaid Ahmed A, A passionate Frontend Developer loves to create new ideas into responsive, user-friendly websites.
+           I enjoy building modern interfaces with HTML, CSS, and JavaScript, and I’m always exploring new ways to add life to the web through animations
+           and interactive designs.</p>
+      </div>
+    </section>
+
+    <!-- Separate Skills Section -->
+<section class="skills-section card">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span class="chip">HTML</span>
+    <span class="chip">CSS</span>
+    <span class="chip">JavaScript</span>
+    <span class="chip">Particles.js</span>
+    <span class="chip">Flask</span>
+    <span class="chip">Java</span>
+    <span class="chip">Django</span>
+    <span class="chip">My SQL</span>
+    <span class="chip">Python</span>
+    <span class="chip">C++</span>
+    <span class="chip">UI/UX Designs</span>
+    <span class="chip">IOT</span>
+  </div>
+
+    </section>
+
+    <section id="experience">
+  <div class="card">
+    <h2>Experience</h2>
+    <p class="muted">
+      <h3> ShadowFox Web Developer Intern</h3>
+      <p>
+        Built an attractive websites using HTML5, CSS3,JavaScript and Particle.js. Developed dynamic features with implemented and Optimized website to be creative that 
+       maintain websites and web applications by coding and designing their structure, functionality, and performance. It encompasses both front-end development
+       and back-end development like server-side logic, databases, and APIs.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project card">
+          <h3>Portfolio</h3>
+          <p>A personal portfolio website showcasing my skills, experience, and projects. 
+            Features dynamic typing, smooth scroll, theme toggle, and particle.js background.</p>
+          <div class="tech-buttons">
+        <button>HTML5</button>
+        <button>CSS3</button>
+        <button>JavaScript</button>
+        <button>Particle.js</button>
+      </div>
+
+        </article>
+
+        <article class="project card">
+          <h3>Manam-Mental Health Support AI</h3>
+          <p>An Al-powered chat application designed to provide empathetic and non-judgmental mental health support. 
+            It creates a safe space for users to express their feelings and receive gentle guidance. </p>
+            <div class="tech-buttons">
+        <button>AI</button>
+        <button>Flask</button>
+        <button>Python</button>
+        <button>My SQL</button>
+      </div>
+        </article>
+
+        <article class="project card">
+          <h3>Smart Traffic management</h3>
+          <p>Smart Traffic Management is an IoT-based solution designed to analyze, and control traffic flow in real-time.
+            This technology enhances to reduces travel time, minimizes fuel consumption, and contributes to a cleaner environment.</p>
+            <div class="tech-buttons">
+        <button>HTML5</button>
+        <button>CSS3</button>
+        <button>JavaScript</button>
+        <button>React</button>
+        <button>Flutter</button>
+        <button>Node.js</button>
+        <button>AWS IoT</button>
+        <button>Firebase</button>
+      </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="card">
+        <h2>Contact</h2>
+        <p class="muted">Send a message — or email me directly.</p>
+        <form onsubmit="event.preventDefault();alert('This is a demo form — replace with your backend or Formspree.');" style="margin-top:12px;display:grid;gap:8px">
+          <input type="text" placeholder="Your name" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff">
+          <input type="email" placeholder="Email" required style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff">
+          <textarea placeholder="Message" rows="4" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:#fff"></textarea>
+          <div style="display:flex;gap:8px">
+            <button class="btn" type="submit">Send</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+
+    <footer>
+      <section class="social-icons">
+  <a href="https://www.linkedin.com/in/syed-zaid-ahmed-472a26368" target="_blank">
+    <i class="fab fa-linkedin"></i>
+  </a>
+  <a href="https://github.com/syedzaid10" target="_blank">
+    <i class="fab fa-github"></i>
+  </a>
+  <a href="https://www.instagram.com/" target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+</section>
+      © <span id="year"></span> Syed Zaid Ahmed A • Built with HTML, CSS, JS & particles.js
+    </footer>
+  </main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
